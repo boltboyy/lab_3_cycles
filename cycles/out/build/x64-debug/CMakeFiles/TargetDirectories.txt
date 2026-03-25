@@ -1,0 +1,10 @@
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/CMakeFiles/edit_cache.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/CMakeFiles/rebuild_cache.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/Task_1_1.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/Task_1_2.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/Task_2.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/Task_3.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/Task_4.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/Task_5.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/edit_cache.dir
+C:/Users/Vlad/Desktop/Labs/cycles/out/build/x64-debug/cycles/CMakeFiles/rebuild_cache.dir
